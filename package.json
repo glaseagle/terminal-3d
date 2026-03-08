@@ -1,0 +1,25 @@
+{
+  "name": "terminal-3d",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "terminal-3d": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "menu": "node index.js",
+    "cube": "node index.js cube",
+    "sphere": "node index.js sphere",
+    "torus": "node index.js torus",
+    "pyramid": "node index.js pyramid",
+    "wire": "node index.js cube wireframe",
+    "cloud": "node index.js cloud",
+    "galaxy": "node index.js galaxy",
+    "helix": "node index.js helix",
+    "wave": "node index.js wave"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "ASCII 3D shape renderer for the terminal"
+}
